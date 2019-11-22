@@ -32,3 +32,7 @@
 
 ![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/change_device.png)
 
+### Zoomer sur un sous-arbre
+
+![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/zoom_subtree.png)
+
