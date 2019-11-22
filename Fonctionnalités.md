@@ -12,7 +12,11 @@
   - ajouter un dispositif (dupliquer la tâche)
 
 ## Diagrammes de séquence
-### Load a RDF file
+### Charger un fichier RDF
 
 ![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/load_rdf.png)
+
+### Appliquer une règle de répartition
+
+
 
