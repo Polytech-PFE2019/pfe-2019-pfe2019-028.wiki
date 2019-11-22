@@ -1,9 +1,14 @@
 - Charger un fichier RDF
 - Afficher l'arbre des tâches
 - Afficher la liste des chemins
+- Zoomer sur un sous-arbre
 - Appliquer une règle de répartition
 - Appliquer une règle de warning
-- Modifier les tâches 
-- Ajouter des tâches dans les chemin (notification)
-- Gérer les warnings : créer un territoire, changer de dispositif
+- Modifier le dispositif d'une tâche
+- Ajouter un tâche dans un chemin (ex : notification)
+- Résoudre un warning : 
+  - changer un dispositif
+  - ajouter un territoire (peut provoquer d'autres warnings)
+  - ajouter un dispositif (dupliquer la tâche)
+
 
