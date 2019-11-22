@@ -11,4 +11,6 @@
   - ajouter un territoire (peut provoquer d'autres warnings)
   - ajouter un dispositif (dupliquer la tâche)
 
+## Diagrammes de séquence
+IN PROGRESS
 
