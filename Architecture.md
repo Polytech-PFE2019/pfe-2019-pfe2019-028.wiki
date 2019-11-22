@@ -29,6 +29,3 @@ Les warnings sont de plusieurs types:
 - Alternance de mêmes dispositifs
 - Partage d'une tâche entre plusieurs chemins rendant sa modification conséquente
 - Nombre de territoires élevé sur un même dispositif. 
-
-## Diagrammes de séquence
-IN PROGRESS
