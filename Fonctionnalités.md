@@ -25,3 +25,11 @@
 
 ![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/add_territory.png)
 
+### Ajouter une nouvelle tache
+
+![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/add_task.png)
+
+### Changer le dispositif d'une tache
+
+![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/change_device.png)
+
