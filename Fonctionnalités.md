@@ -20,3 +20,8 @@
 
 ![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/apply_rule.png)
 
+
+### Ajouter un nouveau territoire
+
+![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/add_territory.png)
+
