@@ -1,5 +1,3 @@
-# Architecture of the system
-
 Notre système est composé de 4 services :
 - Path
 - Task/Tree
