@@ -4,6 +4,8 @@ Notre système est composé de 4 services :
 - Device/Territory 
 - RDF/SPARQL
 
+![](https://github.com/Polytech-PFE2019/pfe-2019-pfe2019-028/blob/master/wiki_images/global_architecture.png)
+
 ## Path
 Ce service est dédié à la représentation des chemins de tâches extraits depuis l'arbre de tâches. Il permet de calculer les différents chemins de tâche possible à partir de la représentation du CTT disponible dans le service _Task/Tree_. Il offre une interface permettant de faire des opérations sur les chemins ne modifiant pas leur contenu (ex : zoom). Il est également appelé depuis le service _Task/Tree_ à la suite d'opérations modifiant la structure de l'arbre afin d'assurer la cohérence des deux représentations de ce dernier. Les opérations ne modifiant que le contenu du CTT (ex : changement du dispositif d'une tâche) n'ont pas besoin d'être propagées sur les chemins puisque ces derniers font des références sur les tâches. Enfin, le service _Path_ est chargé du calcul d'une partie des warnings (cf. section Warnings) (ex : détecter la redondance d'un changement de dispositif : smartphone - tablette - smartphone - tablette)
 
