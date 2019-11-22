@@ -14,7 +14,7 @@ Ce service sert à représenter les tâches du CTT sous la forme d'objets Java p
 Représentation des dispositifs et des territoires associés à chacun. Le device est une aggregate root par laquelle les tâches accèdent aux territoires auxquels elles ont été associées. 
 
 ## RDF/SPARQL 
-Représentation RDF du CTT. Ce service permet d'appliquer les règles SPARQL de répartition et participe à la fabrication de certains warnings. Lors de l'application d'une règle de répartition, il va appeler le service Device/Territory pour avoir l'ensemble des dispositifs disponibles. Un appel à ce même service sera aussi fait d'une requête de changement de dispositif pour une tâche afin de vérifier que le dispositif existe bien. Enfin, le service _RDF/SPARQL_ est celui qui garantit la cohérence des deux représentations du CTT en faisant des appels sur les services _Task/Tree_ et _Path_ lors de modifications structurelles et des appels au premier seulement lors de modifications non structurelles.
+Représentation RDF du CTT. Ce service permet d'appliquer les règles SPARQL de répartition et participe à la fabrication de certains warnings. Lors de l'application d'une règle de répartition, il va appeler le service _Device/Territory_ pour avoir l'ensemble des dispositifs disponibles. Un appel à ce même service sera aussi fait d'une requête de changement de dispositif pour une tâche afin de vérifier que le dispositif existe bien. Enfin, le service _RDF/SPARQL_ est celui qui garantit la cohérence des deux représentations du CTT en faisant des appels sur les services _Task/Tree_ et _Path_ lors de modifications structurelles et des appels au premier seulement lors de modifications non structurelles.
 
 ## Warnings
 
