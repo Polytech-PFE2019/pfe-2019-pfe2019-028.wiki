@@ -29,3 +29,12 @@ Les warnings sont de plusieurs types:
 - Alternance de mêmes dispositifs
 - Partage d'une tâche entre plusieurs chemins rendant sa modification conséquente
 - Nombre de territoires élevé sur un même dispositif. 
+
+## Ports
+
+Service | Port
+--- | ---
+Path | 8081
+Task/Tree | 8083
+Device/Territory | 8080
+RDF/SPARQL | 8082
